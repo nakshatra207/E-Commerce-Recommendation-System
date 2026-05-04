@@ -5,14 +5,14 @@ INFO:__main__:Loaded 117963 interactions
 INFO:__main__:API available at: http://localhost:8000
 INFO:__main__:Documentation available at: http://localhost:8000/docs
 INFO:__main__:Data Insights Dashboard: http://localhost:8000/insights-dashboard
-INFO:     Started server process [10433]
+INFO:     Started server process [22216]
 INFO:     Waiting for application startup.
 INFO:     Application startup complete.
 INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
-INFO:     127.0.0.1:37618 - "GET /docs HTTP/1.1" 200 OK
-INFO:     127.0.0.1:37642 - "GET /health HTTP/1.1" 200 OK
-INFO:     127.0.0.1:37618 - "GET /openapi.json HTTP/1.1" 200 OK
-NFO:     Shutting down
+INFO:     127.0.0.1:39876 - "GET /docs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39894 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39876 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     Shutting down
 INFO:     Waiting for application shutdown.
 INFO:     Application shutdown complete.
-INFO:     Finished server process [7302]
+INFO:     Finished server process [16210]
