@@ -1,0 +1,502 @@
+[
+  {
+    "product_id": "prod_003343",
+    "category": "home",
+    "subcategory": "furniture",
+    "brand": "Wayfair",
+    "price": 313.92,
+    "description": "High-quality furniture from Wayfair",
+    "features": "Functional design, Modern style",
+    "created_at": "2026-01-01T14:12:10.779999"
+  },
+  {
+    "product_id": "prod_003699",
+    "category": "home",
+    "subcategory": "tools",
+    "brand": "Walmart",
+    "price": 472.87,
+    "description": "High-quality tools from Walmart",
+    "features": "Space-saving, Durable construction, Easy assembly",
+    "created_at": "2026-03-21T14:12:10.783691"
+  },
+  {
+    "product_id": "prod_003307",
+    "category": "books",
+    "subcategory": "comics",
+    "brand": "Penguin",
+    "price": 34.86,
+    "description": "High-quality comics from Penguin",
+    "features": "Educational value, Well-written, Engaging content",
+    "created_at": "2025-12-27T14:12:10.779690"
+  },
+  {
+    "product_id": "prod_001968",
+    "category": "electronics",
+    "subcategory": "headphones",
+    "brand": "ASUS",
+    "price": 1565.59,
+    "description": "High-quality headphones from ASUS",
+    "features": "Sleek design, Latest technology, Premium materials, High-performance processor",
+    "created_at": "2025-05-12T14:12:10.767943"
+  },
+  {
+    "product_id": "prod_001098",
+    "category": "electronics",
+    "subcategory": "gaming",
+    "brand": "HP",
+    "price": 1497.99,
+    "description": "High-quality gaming from HP",
+    "features": "Premium materials, Latest technology, High-performance processor",
+    "created_at": "2026-03-30T14:12:10.760289"
+  },
+  {
+    "product_id": "prod_004735",
+    "category": "electronics",
+    "subcategory": "cameras",
+    "brand": "Apple",
+    "price": 413.27,
+    "description": "High-quality cameras from Apple",
+    "features": "Premium materials, Sleek design, Long battery life, Latest technology",
+    "created_at": "2025-07-23T14:12:10.808136"
+  },
+  {
+    "product_id": "prod_002794",
+    "category": "home",
+    "subcategory": "tools",
+    "brand": "IKEA",
+    "price": 71.66,
+    "description": "High-quality tools from IKEA",
+    "features": "Durable construction, Functional design, Modern style",
+    "created_at": "2025-04-03T14:12:10.775213"
+  },
+  {
+    "product_id": "prod_001803",
+    "category": "sports",
+    "subcategory": "water_sports",
+    "brand": "Adidas",
+    "price": 209.45,
+    "description": "High-quality water_sports from Adidas",
+    "features": "Durable materials, Innovative design",
+    "created_at": "2025-06-30T14:12:10.766490"
+  },
+  {
+    "product_id": "prod_004675",
+    "category": "clothing",
+    "subcategory": "womens",
+    "brand": "H&M",
+    "price": 32.31,
+    "description": "High-quality womens from H&M",
+    "features": "Comfortable fit, Durable material, High-quality fabric",
+    "created_at": "2024-07-29T14:12:10.807623"
+  },
+  {
+    "product_id": "prod_003807",
+    "category": "sports",
+    "subcategory": "cycling",
+    "brand": "Puma",
+    "price": 222.95,
+    "description": "High-quality cycling from Puma",
+    "features": "Durable materials, Professional quality, High-performance, Innovative design",
+    "created_at": "2025-09-03T14:12:10.784653"
+  },
+  {
+    "product_id": "prod_000172",
+    "category": "sports",
+    "subcategory": "water_sports",
+    "brand": "Nike",
+    "price": 375.02,
+    "description": "High-quality water_sports from Nike",
+    "features": "Professional quality, Comfortable fit, Durable materials",
+    "created_at": "2026-04-22T14:12:10.752049"
+  },
+  {
+    "product_id": "prod_000476",
+    "category": "clothing",
+    "subcategory": "womens",
+    "brand": "Zara",
+    "price": 119.49,
+    "description": "High-quality womens from Zara",
+    "features": "Durable material, Comfortable fit",
+    "created_at": "2025-02-19T14:12:10.754769"
+  },
+  {
+    "product_id": "prod_002015",
+    "category": "electronics",
+    "subcategory": "laptops",
+    "brand": "Apple",
+    "price": 1127.86,
+    "description": "High-quality laptops from Apple",
+    "features": "Long battery life, Sleek design, Latest technology, High-performance processor",
+    "created_at": "2025-07-15T14:12:10.768354"
+  },
+  {
+    "product_id": "prod_002453",
+    "category": "electronics",
+    "subcategory": "laptops",
+    "brand": "Samsung",
+    "price": 1385.36,
+    "description": "High-quality laptops from Samsung",
+    "features": "High-performance processor, Latest technology",
+    "created_at": "2024-12-11T14:12:10.772205"
+  },
+  {
+    "product_id": "prod_001066",
+    "category": "books",
+    "subcategory": "comics",
+    "brand": "Penguin",
+    "price": 44.7,
+    "description": "High-quality comics from Penguin",
+    "features": "Educational value, Entertaining, Engaging content, Thought-provoking",
+    "created_at": "2024-12-13T14:12:10.760017"
+  },
+  {
+    "product_id": "prod_004727",
+    "category": "electronics",
+    "subcategory": "headphones",
+    "brand": "Dell",
+    "price": 59.14,
+    "description": "High-quality headphones from Dell",
+    "features": "Long battery life, Premium materials, Sleek design, Latest technology",
+    "created_at": "2025-04-13T14:12:10.808067"
+  },
+  {
+    "product_id": "prod_004344",
+    "category": "sports",
+    "subcategory": "team_sports",
+    "brand": "Nike",
+    "price": 101.18,
+    "description": "High-quality team_sports from Nike",
+    "features": "High-performance, Comfortable fit, Innovative design, Professional quality",
+    "created_at": "2026-03-26T14:12:10.804659"
+  },
+  {
+    "product_id": "prod_003780",
+    "category": "sports",
+    "subcategory": "water_sports",
+    "brand": "Adidas",
+    "price": 256.36,
+    "description": "High-quality water_sports from Adidas",
+    "features": "Innovative design, Comfortable fit",
+    "created_at": "2026-01-14T14:12:10.784400"
+  },
+  {
+    "product_id": "prod_002106",
+    "category": "books",
+    "subcategory": "fiction",
+    "brand": "Random House",
+    "price": 48.13,
+    "description": "High-quality fiction from Random House",
+    "features": "Well-written, Engaging content",
+    "created_at": "2024-09-15T14:12:10.769157"
+  },
+  {
+    "product_id": "prod_004416",
+    "category": "books",
+    "subcategory": "fiction",
+    "brand": "Random House",
+    "price": 15.44,
+    "description": "High-quality fiction from Random House",
+    "features": "Educational value, Engaging content, Well-written",
+    "created_at": "2025-06-26T14:12:10.805304"
+  },
+  {
+    "product_id": "prod_002184",
+    "category": "sports",
+    "subcategory": "outdoor",
+    "brand": "Under Armour",
+    "price": 94.1,
+    "description": "High-quality outdoor from Under Armour",
+    "features": "Durable materials, Innovative design, Professional quality, Comfortable fit",
+    "created_at": "2025-11-29T14:12:10.769851"
+  },
+  {
+    "product_id": "prod_002954",
+    "category": "sports",
+    "subcategory": "outdoor",
+    "brand": "Under Armour",
+    "price": 132.13,
+    "description": "High-quality outdoor from Under Armour",
+    "features": "Innovative design, High-performance, Durable materials, Professional quality",
+    "created_at": "2025-03-04T14:12:10.776629"
+  },
+  {
+    "product_id": "prod_000141",
+    "category": "clothing",
+    "subcategory": "womens",
+    "brand": "Levi's",
+    "price": 250.95,
+    "description": "High-quality womens from Levi's",
+    "features": "Easy care, Stylish design, Durable material, High-quality fabric",
+    "created_at": "2025-10-02T14:12:10.751787"
+  },
+  {
+    "product_id": "prod_001973",
+    "category": "clothing",
+    "subcategory": "kids",
+    "brand": "H&M",
+    "price": 79.5,
+    "description": "High-quality kids from H&M",
+    "features": "Durable material, High-quality fabric, Easy care",
+    "created_at": "2025-10-11T14:12:10.767989"
+  },
+  {
+    "product_id": "prod_004088",
+    "category": "sports",
+    "subcategory": "cycling",
+    "brand": "Under Armour",
+    "price": 233.49,
+    "description": "High-quality cycling from Under Armour",
+    "features": "High-performance, Professional quality",
+    "created_at": "2024-04-28T14:12:10.787134"
+  },
+  {
+    "product_id": "prod_000300",
+    "category": "electronics",
+    "subcategory": "tablets",
+    "brand": "Samsung",
+    "price": 1643.86,
+    "description": "High-quality tablets from Samsung",
+    "features": "Premium materials, Sleek design, Long battery life",
+    "created_at": "2024-07-05T14:12:10.753179"
+  },
+  {
+    "product_id": "prod_003839",
+    "category": "electronics",
+    "subcategory": "headphones",
+    "brand": "ASUS",
+    "price": 1450.29,
+    "description": "High-quality headphones from ASUS",
+    "features": "Premium materials, Sleek design",
+    "created_at": "2024-12-04T14:12:10.784931"
+  },
+  {
+    "product_id": "prod_003271",
+    "category": "sports",
+    "subcategory": "fitness",
+    "brand": "Under Armour",
+    "price": 156.56,
+    "description": "High-quality fitness from Under Armour",
+    "features": "Professional quality, Durable materials",
+    "created_at": "2025-01-29T14:12:10.779372"
+  },
+  {
+    "product_id": "prod_004864",
+    "category": "sports",
+    "subcategory": "fitness",
+    "brand": "Nike",
+    "price": 359.96,
+    "description": "High-quality fitness from Nike",
+    "features": "High-performance, Innovative design",
+    "created_at": "2024-07-25T14:12:10.809249"
+  },
+  {
+    "product_id": "prod_004180",
+    "category": "books",
+    "subcategory": "educational",
+    "brand": "Penguin",
+    "price": 36.84,
+    "description": "High-quality educational from Penguin",
+    "features": "Thought-provoking, Educational value",
+    "created_at": "2026-02-26T14:12:10.803061"
+  },
+  {
+    "product_id": "prod_002421",
+    "category": "clothing",
+    "subcategory": "shoes",
+    "brand": "Gap",
+    "price": 265.42,
+    "description": "High-quality shoes from Gap",
+    "features": "Durable material, High-quality fabric, Stylish design",
+    "created_at": "2025-05-19T14:12:10.771927"
+  },
+  {
+    "product_id": "prod_000135",
+    "category": "home",
+    "subcategory": "kitchen",
+    "brand": "Home Depot",
+    "price": 102.14,
+    "description": "High-quality kitchen from Home Depot",
+    "features": "Space-saving, Functional design, Modern style, Durable construction",
+    "created_at": "2025-12-08T14:12:10.751738"
+  },
+  {
+    "product_id": "prod_004524",
+    "category": "sports",
+    "subcategory": "water_sports",
+    "brand": "Reebok",
+    "price": 210.37,
+    "description": "High-quality water_sports from Reebok",
+    "features": "High-performance, Professional quality, Innovative design, Durable materials",
+    "created_at": "2026-03-28T14:12:10.806289"
+  },
+  {
+    "product_id": "prod_003842",
+    "category": "sports",
+    "subcategory": "fitness",
+    "brand": "Nike",
+    "price": 375.64,
+    "description": "High-quality fitness from Nike",
+    "features": "Professional quality, Comfortable fit, Durable materials, Innovative design",
+    "created_at": "2025-05-19T14:12:10.784956"
+  },
+  {
+    "product_id": "prod_004684",
+    "category": "books",
+    "subcategory": "comics",
+    "brand": "Simon & Schuster",
+    "price": 5.25,
+    "description": "High-quality comics from Simon & Schuster",
+    "features": "Engaging content, Well-written",
+    "created_at": "2024-12-19T14:12:10.807698"
+  },
+  {
+    "product_id": "prod_000767",
+    "category": "sports",
+    "subcategory": "cycling",
+    "brand": "Puma",
+    "price": 134.46,
+    "description": "High-quality cycling from Puma",
+    "features": "Professional quality, Comfortable fit",
+    "created_at": "2024-06-29T14:12:10.757359"
+  },
+  {
+    "product_id": "prod_000666",
+    "category": "electronics",
+    "subcategory": "smartphones",
+    "brand": "LG",
+    "price": 1944.48,
+    "description": "High-quality smartphones from LG",
+    "features": "Long battery life, Sleek design",
+    "created_at": "2024-05-31T14:12:10.756467"
+  },
+  {
+    "product_id": "prod_004381",
+    "category": "sports",
+    "subcategory": "team_sports",
+    "brand": "New Balance",
+    "price": 119.4,
+    "description": "High-quality team_sports from New Balance",
+    "features": "Comfortable fit, Professional quality",
+    "created_at": "2026-03-04T14:12:10.804977"
+  },
+  {
+    "product_id": "prod_001437",
+    "category": "sports",
+    "subcategory": "cycling",
+    "brand": "Reebok",
+    "price": 264.18,
+    "description": "High-quality cycling from Reebok",
+    "features": "Professional quality, High-performance",
+    "created_at": "2024-11-12T14:12:10.763282"
+  },
+  {
+    "product_id": "prod_000403",
+    "category": "electronics",
+    "subcategory": "gaming",
+    "brand": "ASUS",
+    "price": 1958.15,
+    "description": "High-quality gaming from ASUS",
+    "features": "Sleek design, High-performance processor",
+    "created_at": "2025-10-25T14:12:10.754108"
+  },
+  {
+    "product_id": "prod_003288",
+    "category": "sports",
+    "subcategory": "cycling",
+    "brand": "Reebok",
+    "price": 139.95,
+    "description": "High-quality cycling from Reebok",
+    "features": "Professional quality, High-performance, Comfortable fit, Innovative design",
+    "created_at": "2024-05-11T14:12:10.779529"
+  },
+  {
+    "product_id": "prod_004017",
+    "category": "clothing",
+    "subcategory": "mens",
+    "brand": "Zara",
+    "price": 105.22,
+    "description": "High-quality mens from Zara",
+    "features": "Durable material, Stylish design, High-quality fabric",
+    "created_at": "2025-12-17T14:12:10.786508"
+  },
+  {
+    "product_id": "prod_001085",
+    "category": "electronics",
+    "subcategory": "tablets",
+    "brand": "ASUS",
+    "price": 617.67,
+    "description": "High-quality tablets from ASUS",
+    "features": "Premium materials, Latest technology",
+    "created_at": "2025-09-03T14:12:10.760181"
+  },
+  {
+    "product_id": "prod_001421",
+    "category": "clothing",
+    "subcategory": "womens",
+    "brand": "H&M",
+    "price": 69.8,
+    "description": "High-quality womens from H&M",
+    "features": "Stylish design, High-quality fabric",
+    "created_at": "2025-02-27T14:12:10.763146"
+  },
+  {
+    "product_id": "prod_003434",
+    "category": "books",
+    "subcategory": "non-fiction",
+    "brand": "HarperCollins",
+    "price": 28.2,
+    "description": "High-quality non-fiction from HarperCollins",
+    "features": "Educational value, Thought-provoking, Well-written",
+    "created_at": "2026-02-13T14:12:10.780784"
+  },
+  {
+    "product_id": "prod_000827",
+    "category": "sports",
+    "subcategory": "water_sports",
+    "brand": "Puma",
+    "price": 396.88,
+    "description": "High-quality water_sports from Puma",
+    "features": "Comfortable fit, High-performance",
+    "created_at": "2025-06-02T14:12:10.757877"
+  },
+  {
+    "product_id": "prod_003180",
+    "category": "clothing",
+    "subcategory": "accessories",
+    "brand": "H&M",
+    "price": 261.35,
+    "description": "High-quality accessories from H&M",
+    "features": "Stylish design, Durable material, Comfortable fit, Easy care",
+    "created_at": "2025-08-24T14:12:10.778594"
+  },
+  {
+    "product_id": "prod_001446",
+    "category": "clothing",
+    "subcategory": "shoes",
+    "brand": "Nike",
+    "price": 110.24,
+    "description": "High-quality shoes from Nike",
+    "features": "Easy care, Comfortable fit, High-quality fabric",
+    "created_at": "2024-12-26T14:12:10.763356"
+  },
+  {
+    "product_id": "prod_000458",
+    "category": "books",
+    "subcategory": "comics",
+    "brand": "Penguin",
+    "price": 20.65,
+    "description": "High-quality comics from Penguin",
+    "features": "Thought-provoking, Educational value",
+    "created_at": "2024-08-09T14:12:10.754604"
+  },
+  {
+    "product_id": "prod_001985",
+    "category": "home",
+    "subcategory": "tools",
+    "brand": "Amazon Basics",
+    "price": 171.21,
+    "description": "High-quality tools from Amazon Basics",
+    "features": "Space-saving, Functional design, Easy assembly",
+    "created_at": "2025-04-13T14:12:10.768092"
+  }
+]

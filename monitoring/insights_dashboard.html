@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Insights Dashboard</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        .metric-card {
+            @apply bg-white rounded-lg shadow-md p-6 border border-gray-200;
+        }
+        .metric-value {
+            @apply text-3xl font-bold text-blue-600;
+        }
+        .metric-label {
+            @apply text-gray-600 text-sm mt-2;
+        }
+        .grade-excellent { @apply text-green-600; }
+        .grade-good { @apply text-blue-600; }
+        .grade-fair { @apply text-yellow-600; }
+        .grade-poor { @apply text-orange-600; }
+        .grade-very-poor { @apply text-red-600; }
+        .insight-card {
+            @apply bg-white rounded-lg shadow-md p-6 border border-gray-200 mb-4;
+        }
+        .upload-area {
+            @apply border-2 border-dashed border-gray-300 rounded-lg p-8 text-center hover:border-blue-500 transition-colors;
+        }
+        .upload-area.dragover {
+            @apply border-blue-500 bg-blue-50;
+        }
+    </style>
+</head>
+<body class="bg-gray-100">
+    <div class="container mx-auto px-4 py-8">
+        <header class="mb-8">
+            <h1 class="text-4xl font-bold text-gray-800">📊 Data Insights Dashboard</h1>
+            <p class="text-gray-600 mt-2">Upload any CSV file to get comprehensive data analysis and insights</p>
+        </header>
+
+        <!-- Upload Section -->
+        <section class="mb-8">
+            <div class="insight-card">
+                <h2 class="text-2xl font-semibold text-gray-800 mb-4">📁 Upload CSV File</h2>
+                <div id="uploadArea" class="upload-area">
+                    <input type="file" id="csvFile" accept=".csv" class="hidden">
+                    <div class="mb-4">
+                        <svg class="mx-auto h-12 w-12 text-gray-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12" />
+                        </svg>
+                    </div>
+                    <p class="text-lg text-gray-600 mb-2">Drop your CSV file here or click to browse</p>
+                    <p class="text-sm text-gray-500">Maximum file size: 50MB</p>
+                    <button onclick="document.getElementById('csvFile').click()" class="mt-4 bg-blue-500 text-white px-6 py-2 rounded-lg hover:bg-blue-600">
+                        Choose File
+                    </button>
+                </div>
+                <div id="uploadProgress" class="hidden mt-4">
+                    <div class="bg-blue-100 border border-blue-400 text-blue-700 px-4 py-3 rounded">
+                        <p class="font-semibold">Analyzing your data...</p>
+                        <p class="text-sm">This may take a moment for large datasets</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Results Section -->
+        <section id="resultsSection" class="hidden">
+            <!-- Data Overview -->
+            <div class="insight-card">
+                <h2 class="text-2xl font-semibold text-gray-800 mb-4">📋 Dataset Overview</h2>
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-4" id="overviewMetrics">
+                    <!-- Metrics will be populated here -->
+                </div>
+            </div>
+
+            <!-- Data Quality -->
+            <div class="insight-card">
+                <h2 class="text-2xl font-semibold text-gray-800 mb-4">✅ Data Quality Assessment</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                        <div class="mb-4">
+                            <span class="text-gray-600">Overall Quality Score:</span>
+                            <span id="qualityScore" class="text-3xl font-bold ml-2">-</span>
+                        </div>
+                        <div class="mb-4">
+                            <span class="text-gray-600">Quality Grade:</span>
+                            <span id="qualityGrade" class="text-2xl font-bold ml-2">-</span>
+                        </div>
+                    </div>
+                    <div>
+                        <h3 class="font-semibold mb-2">Quality Issues:</h3>
+                        <ul id="qualityIssues" class="list-disc list-inside text-gray-600">
+                            <!-- Issues will be populated here -->
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Column Analysis -->
+            <div class="insight-card">
+                <h2 class="text-2xl font-semibold text-gray-800 mb-4">📊 Column Analysis</h2>
+                <div id="columnAnalysis" class="space-y-4">
+                    <!-- Column analysis will be populated here -->
+                </div>
+            </div>
+
+            <!-- Statistical Summary -->
+            <div class="insight-card">
+                <h2 class="text-2xl font-semibold text-gray-800 mb-4">📈 Statistical Summary</h2>
+                <div id="statisticalSummary">
+                    <!-- Statistics will be populated here -->
+                </div>
+            </div>
+
+            <!-- Correlations -->
+            <div class="insight-card">
+                <h2 class="text-2xl font-semibold text-gray-800 mb-4">🔗 Correlations</h2>
+                <div id="correlations">
+                    <!-- Correlations will be populated here -->
+                </div>
+            </div>
+
+            <!-- Patterns -->
+            <div class="insight-card">
+                <h2 class="text-2xl font-semibold text-gray-800 mb-4">🔍 Patterns & Trends</h2>
+                <div id="patterns">
+                    <!-- Patterns will be populated here -->
+                </div>
+            </div>
+
+            <!-- Recommendations -->
+            <div class="insight-card">
+                <h2 class="text-2xl font-semibold text-gray-800 mb-4">💡 Recommendations</h2>
+                <ul id="recommendations" class="list-disc list-inside space-y-2">
+                    <!-- Recommendations will be populated here -->
+                </ul>
+            </div>
+
+            <!-- Business Insights -->
+            <div class="insight-card">
+                <h2 class="text-2xl font-semibold text-gray-800 mb-4">💼 Business Insights</h2>
+                <div id="businessInsights" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <!-- Business insights populated here -->
+                </div>
+            </div>
+
+            <!-- Visualizations -->
+            <div class="insight-card">
+                <h2 class="text-2xl font-semibold text-gray-800 mb-4">📊 Visualizations</h2>
+                <div id="visualizations" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <!-- Charts will be populated here -->
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script>
+        // File upload handling
+        const uploadArea = document.getElementById('uploadArea');
+        const csvFile = document.getElementById('csvFile');
+        const uploadProgress = document.getElementById('uploadProgress');
+        const resultsSection = document.getElementById('resultsSection');
+
+        // Drag and drop
+        uploadArea.addEventListener('dragover', (e) => {
+            e.preventDefault();
+            uploadArea.classList.add('dragover');
+        });
+
+        uploadArea.addEventListener('dragleave', () => {
+            uploadArea.classList.remove('dragover');
+        });
+
+        uploadArea.addEventListener('drop', (e) => {
+            e.preventDefault();
+            uploadArea.classList.remove('dragover');
+            
+            const files = e.dataTransfer.files;
+            if (files.length > 0) {
+                handleFileUpload(files[0]);
+            }
+        });
+
+        csvFile.addEventListener('change', (e) => {
+            if (e.target.files.length > 0) {
+                handleFileUpload(e.target.files[0]);
+            }
+        });
+
+        async function handleFileUpload(file) {
+            if (!file.name.endsWith('.csv')) {
+                alert('Please upload a CSV file');
+                return;
+            }
+
+            if (file.size > 50 * 1024 * 1024) {
+                alert('File size too large. Please upload files smaller than 50MB');
+                return;
+            }
+
+            uploadProgress.classList.remove('hidden');
+            
+            const formData = new FormData();
+            formData.append('file', file);
+
+            try {
+                const response = await fetch('/upload-csv', {
+                    method: 'POST',
+                    body: formData
+                });
+
+                const result = await response.json();
+
+                if (result.success) {
+                    displayInsights(result.insights);
+                } else {
+                    alert('Error: ' + result.message);
+                }
+            } catch (error) {
+                alert('Error uploading file: ' + error.message);
+            } finally {
+                uploadProgress.classList.add('hidden');
+            }
+        }
+
+        function displayInsights(insights) {
+            resultsSection.classList.remove('hidden');
+            
+            // Dataset Overview
+            const overview = insights.dataset_overview;
+            document.getElementById('overviewMetrics').innerHTML = `
+                <div class="metric-card">
+                    <div class="metric-value">${overview.shape.rows.toLocaleString()}</div>
+                    <div class="metric-label">Rows</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-value">${overview.shape.columns}</div>
+                    <div class="metric-label">Columns</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-value">${overview.memory_usage}</div>
+                    <div class="metric-label">Memory Usage</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-value">${overview.duplicate_rows}</div>
+                    <div class="metric-label">Duplicate Rows</div>
+                </div>
+            `;
+
+            // Data Quality
+            const quality = insights.data_quality;
+            document.getElementById('qualityScore').textContent = quality.overall_score.toFixed(1);
+            document.getElementById('qualityGrade').textContent = quality.grade;
+            document.getElementById('qualityGrade').className = `text-2xl font-bold ml-2 grade-${quality.grade.toLowerCase().split(' ')[0].replace('very-', 'very-').replace(' ', '-')}`;
+            
+            const issuesHtml = quality.issues.map(issue => `<li>${issue}</li>`).join('');
+            document.getElementById('qualityIssues').innerHTML = issuesHtml || '<li class="text-green-600">No major issues detected</li>';
+
+            // Column Analysis
+            const columnHtml = Object.entries(insights.column_analysis).slice(0, 5).map(([col, info]) => `
+                <div class="border-l-4 border-blue-500 pl-4">
+                    <h4 class="font-semibold">${col}</h4>
+                    <p class="text-sm text-gray-600">Type: ${info.data_type}</p>
+                    <p class="text-sm text-gray-600">Missing: ${info.null_percentage.toFixed(1)}%</p>
+                    ${info.unique_values ? `<p class="text-sm text-gray-600">Unique values: ${info.unique_values}</p>` : ''}
+                    ${info.mean ? `<p class="text-sm text-gray-600">Mean: ${info.mean.toFixed(2)}</p>` : ''}
+                </div>
+            `).join('');
+            document.getElementById('columnAnalysis').innerHTML = columnHtml;
+
+            // Statistical Summary
+            const stats = insights.statistical_summary.descriptive_stats;
+            if (stats && Object.keys(stats).length > 0) {
+                const firstCol = Object.keys(stats)[0];
+                const colStats = stats[firstCol];
+                document.getElementById('statisticalSummary').innerHTML = `
+                    <div class="overflow-x-auto">
+                        <table class="min-w-full bg-white border border-gray-300">
+                            <thead class="bg-gray-50">
+                                <tr>
+                                    <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Metric</th>
+                                    <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Value</th>
+                                </tr>
+                            </thead>
+                            <tbody class="bg-white divide-y divide-gray-200">
+                                <tr><td class="px-6 py-4 whitespace-nowrap">Count</td><td class="px-6 py-4">${colStats.count}</td></tr>
+                                <tr><td class="px-6 py-4 whitespace-nowrap">Mean</td><td class="px-6 py-4">${colStats.mean?.toFixed(2) || 'N/A'}</td></tr>
+                                <tr><td class="px-6 py-4 whitespace-nowrap">Std Dev</td><td class="px-6 py-4">${colStats.std?.toFixed(2) || 'N/A'}</td></tr>
+                                <tr><td class="px-6 py-4 whitespace-nowrap">Min</td><td class="px-6 py-4">${colStats.min?.toFixed(2) || 'N/A'}</td></tr>
+                                <tr><td class="px-6 py-4 whitespace-nowrap">Max</td><td class="px-6 py-4">${colStats.max?.toFixed(2) || 'N/A'}</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                `;
+            }
+
+            // Correlations
+            const correlations = insights.correlations.numeric_correlations?.strong_correlations || [];
+            if (correlations.length > 0) {
+                const corrHtml = correlations.map(corr => `
+                    <div class="border-l-4 border-purple-500 pl-4 mb-2">
+                        <p class="font-semibold">${corr.variable1} ↔ ${corr.variable2}</p>
+                        <p class="text-sm text-gray-600">Correlation: ${corr.correlation.toFixed(3)} (${corr.strength})</p>
+                    </div>
+                `).join('');
+                document.getElementById('correlations').innerHTML = corrHtml;
+            } else {
+                document.getElementById('correlations').innerHTML = '<p class="text-gray-600">No strong correlations found</p>';
+            }
+
+            // Patterns
+            const patterns = insights.patterns;
+            const patternsHtml = [];
+            if (Object.keys(patterns.trends).length > 0) {
+                patternsHtml.push('<div><h4 class="font-semibold">📈 Trends Detected</h4><ul class="list-disc list-inside text-gray-600">' + 
+                    Object.keys(patterns.trends).map(key => `<li>${key}: ${patterns.trends[key].data_points} data points</li>`).join('') + '</ul></div>');
+            }
+            if (Object.keys(patterns.clusters).length > 0) {
+                patternsHtml.push('<div><h4 class="font-semibold">🎯 Clustering Patterns</h4><ul class="list-disc list-inside text-gray-600">' + 
+                    Object.keys(patterns.clusters).map(key => `<li>${key}: Pareto principle detected</li>`).join('') + '</ul></div>');
+            }
+            document.getElementById('patterns').innerHTML = patternsHtml.join('') || '<p class="text-gray-600">No significant patterns detected</p>';
+
+            // Recommendations
+            const recommendationsHtml = insights.recommendations.map(rec => `<li>${rec}</li>`).join('');
+            document.getElementById('recommendations').innerHTML = recommendationsHtml;
+
+            // Business Insights
+            const bi = insights.business_insights || {};
+            const topCategories = (bi.top_categories || []).slice(0, 5).map(x => `<li>${x.name}: ${x.count}</li>`).join('');
+            const topRegions = (bi.top_regions || []).slice(0, 5).map(x => `<li>${x.name}: ${x.count}</li>`).join('');
+            const statusMix = Object.entries(bi.purchase_status_mix || {}).slice(0, 5).map(([k, v]) => `<li>${k}: ${v}</li>`).join('');
+            document.getElementById('businessInsights').innerHTML = `
+                <div class="metric-card">
+                    <div class="metric-label">Total Revenue</div>
+                    <div class="metric-value">${bi.total_revenue ? bi.total_revenue.toLocaleString(undefined, {maximumFractionDigits: 2}) : 'N/A'}</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-label">Avg Order Value</div>
+                    <div class="metric-value">${bi.avg_order_value ? bi.avg_order_value.toFixed(2) : 'N/A'}</div>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-2">Top Categories</h4>
+                    <ul class="list-disc list-inside text-gray-600">${topCategories || '<li>N/A</li>'}</ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-2">Top Regions</h4>
+                    <ul class="list-disc list-inside text-gray-600">${topRegions || '<li>N/A</li>'}</ul>
+                </div>
+                <div class="md:col-span-2">
+                    <h4 class="font-semibold mb-2">Status Mix</h4>
+                    <ul class="list-disc list-inside text-gray-600">${statusMix || '<li>N/A</li>'}</ul>
+                </div>
+            `;
+
+            // Visualizations
+            const visualizations = insights.visualizations;
+            const vizHtml = [];
+            Object.entries(visualizations || {}).forEach(([key, value]) => {
+                if (key === 'error' || !value) return;
+                const title = key.replaceAll('_', ' ').replace(/\b\w/g, c => c.toUpperCase());
+                vizHtml.push(`
+                    <div>
+                        <h3 class="font-semibold mb-2">${title}</h3>
+                        <img src="data:image/png;base64,${value}" alt="${title}" class="w-full rounded">
+                    </div>
+                `);
+            });
+            document.getElementById('visualizations').innerHTML = vizHtml.join('') || '<p class="text-gray-600">No visualizations available</p>';
+
+            // Scroll to results
+            resultsSection.scrollIntoView({ behavior: 'smooth' });
+        }
+    </script>
+</body>
+</html>

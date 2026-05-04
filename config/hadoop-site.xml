@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="configuration.xsl"?>
+<configuration>
+    <!-- HDFS Configuration -->
+    <property>
+        <name>fs.defaultFS</name>
+        <value>hdfs://localhost:9000</value>
+        <description>The default file system URI</description>
+    </property>
+    
+    <property>
+        <name>hadoop.tmp.dir</name>
+        <value>/tmp/hadoop-${user.name}</value>
+        <description>A base for other temporary directories</description>
+    </property>
+    
+    <!-- MapReduce Configuration -->
+    <property>
+        <name>mapreduce.framework.name</name>
+        <value>yarn</value>
+        <description>The runtime framework for executing MapReduce jobs</description>
+    </property>
+    
+    <property>
+        <name>mapreduce.jobtracker.address</name>
+        <value>localhost:9001</value>
+        <description>The host and port that the MapReduce job tracker runs at</description>
+    </property>
+    
+    <!-- YARN Configuration -->
+    <property>
+        <name>yarn.nodemanager.aux-services</name>
+        <value>mapreduce_shuffle</value>
+        <description>The auxiliary services of NodeManager</description>
+    </property>
+    
+    <property>
+        <name>yarn.resourcemanager.hostname</name>
+        <value>localhost</value>
+        <description>The hostname of the RM</description>
+    </property>
+    
+    <!-- Memory Configuration for Recommendation System -->
+    <property>
+        <name>mapreduce.map.memory.mb</name>
+        <value>4096</value>
+        <description>The amount of memory to request from the scheduler for each map task</description>
+    </property>
+    
+    <property>
+        <name>mapreduce.reduce.memory.mb</name>
+        <value>8192</value>
+        <description>The amount of memory to request from the scheduler for each reduce task</description>
+    </property>
+    
+    <property>
+        <name>mapreduce.map.java.opts</name>
+        <value>-Xmx3072m</value>
+        <description>Java opts for the map tasks</description>
+    </property>
+    
+    <property>
+        <name>mapreduce.reduce.java.opts</name>
+        <value>-Xmx6144m</value>
+        <description>Java opts for the reduce tasks</description>
+    </property>
+    
+    <!-- Replication Configuration -->
+    <property>
+        <name>dfs.replication</name>
+        <value>2</value>
+        <description>Default block replication</description>
+    </property>
+    
+    <!-- Block Size Configuration -->
+    <property>
+        <name>dfs.blocksize</name>
+        <value>268435456</value>
+        <description>Default block size (256MB) for large datasets</description>
+    </property>
+</configuration>

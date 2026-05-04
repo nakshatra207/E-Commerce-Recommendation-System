@@ -1,0 +1,1002 @@
+[
+  {
+    "user_id": "user_000028",
+    "product_id": "prod_002148",
+    "interaction_type": "view",
+    "rating": null,
+    "timestamp": "2026-04-12T14:12:11.203917",
+    "session_id": "session_009831",
+    "device_type": "desktop",
+    "price": 491.43
+  },
+  {
+    "user_id": "user_000403",
+    "product_id": "prod_003756",
+    "interaction_type": "cart",
+    "rating": null,
+    "timestamp": "2026-04-18T14:12:11.183729",
+    "session_id": "session_006189",
+    "device_type": "desktop",
+    "price": 86.99
+  },
+  {
+    "user_id": "user_000010",
+    "product_id": "prod_004970",
+    "interaction_type": "click",
+    "rating": null,
+    "timestamp": "2026-04-18T14:12:11.231283",
+    "session_id": "session_004317",
+    "device_type": "tablet",
+    "price": 228.12
+  },
+  {
+    "user_id": "user_000523",
+    "product_id": "prod_001720",
+    "interaction_type": "view",
+    "rating": null,
+    "timestamp": "2026-04-28T14:12:11.044840",
+    "session_id": "session_009097",
+    "device_type": "tablet",
+    "price": 221.1
+  },
+  {
+    "user_id": "user_000321",
+    "product_id": "prod_003035",
+    "interaction_type": "wishlist",
+    "rating": null,
+    "timestamp": "2026-04-12T14:12:11.283416",
+    "session_id": "session_000214",
+    "device_type": "desktop",
+    "price": 99.98
+  },
+  {
+    "user_id": "user_000965",
+    "product_id": "prod_004443",
+    "interaction_type": "view",
+    "rating": null,
+    "timestamp": "2026-04-12T14:12:11.030644",
+    "session_id": "session_006083",
+    "device_type": "tablet",
+    "price": 288.56
+  },
+  {
+    "user_id": "user_000214",
+    "product_id": "prod_004492",
+    "interaction_type": "click",
+    "rating": null,
+    "timestamp": "2026-03-25T14:12:11.214007",
+    "session_id": "session_006307",
+    "device_type": "tablet",
+    "price": 451.85
+  },
+  {
+    "user_id": "user_000346",
+    "product_id": "prod_003946",
+    "interaction_type": "click",
+    "rating": null,
+    "timestamp": "2026-04-01T14:12:10.971070",
+    "session_id": "session_007470",
+    "device_type": "mobile",
+    "price": 321.26
+  },
+  {
+    "user_id": "user_000012",
+    "product_id": "prod_000321",
+    "interaction_type": "click",
+    "rating": null,
+    "timestamp": "2026-04-16T14:12:10.964842",
+    "session_id": "session_007644",
+    "device_type": "tablet",
+    "price": 109.54
+  },
+  {
+    "user_id": "user_000597",
+    "product_id": "prod_002177",
+    "interaction_type": "view",
+    "rating": null,
+    "timestamp": "2026-03-17T14:12:11.290242",
+    "session_id": "session_004099",
+    "device_type": "mobile",
+    "price": 1905.69
+  },
+  {
+    "user_id": "user_000069",
+    "product_id": "prod_004372",
+    "interaction_type": "view",
+    "rating": null,
+    "timestamp": "2026-01-11T14:12:10.877618",
+    "session_id": "session_003927",
+    "device_type": "tablet",
+    "price": 157.9
+  },
+  {
+    "user_id": "user_000223",
+    "product_id": "prod_000869",
+    "interaction_type": "view",
+    "rating": null,
+    "timestamp": "2026-04-04T14:12:11.062893",
+    "session_id": "session_008959",
+    "device_type": "desktop",
+    "price": 52.12
+  },
+  {
+    "user_id": "user_000849",
+    "product_id": "prod_001997",
+    "interaction_type": "view",
+    "rating": null,
+    "timestamp": "2026-04-13T14:12:11.132629",
+    "session_id": "session_005397",
+    "device_type": "desktop",
+    "price": 1213.73
+  },
+  {
+    "user_id": "user_000682",
+    "product_id": "prod_002500",
+    "interaction_type": "view",
+    "rating": null,
+    "timestamp": "2026-04-27T14:12:10.881301",
+    "session_id": "session_000506",
+    "device_type": "tablet",
+    "price": 346.64
+  },
+  {
+    "user_id": "user_000975",
+    "product_id": "prod_000857",
+    "interaction_type": "view",
+    "rating": null,
+    "timestamp": "2026-01-18T14:12:10.815746",
+    "session_id": "session_006083",
+    "device_type": "tablet",
+    "price": 45.24
+  },
+  {
+    "user_id": "user_000788",
+    "product_id": "prod_001049",
+    "interaction_type": "click",
+    "rating": null,
+    "timestamp": "2026-04-20T14:12:11.050162",
+    "session_id": "session_001707",
+    "device_type": "desktop",
+    "price": 1362.08
+  },
+  {
+    "user_id": "user_000039",
+    "product_id": "prod_004509",
+    "interaction_type": "purchase",
+    "rating": 3.5,
+    "timestamp": "2026-04-25T14:12:10.983502",
+    "session_id": "session_001541",
+    "device_type": "tablet",
+    "price": 177.08
+  },
+  {
+    "user_id": "user_000099",
+    "product_id": "prod_000766",
+    "interaction_type": "purchase",
+    "rating": 2.9,
+    "timestamp": "2026-03-29T14:12:10.902166",
+    "session_id": "session_006024",
+    "device_type": "desktop",
+    "price": 27.54
+  },
+  {
+    "user_id": "user_000001",
+    "product_id": "prod_001049",
+    "interaction_type": "cart",
+    "rating": null,
+    "timestamp": "2026-04-17T14:12:11.224041",
+    "session_id": "session_009841",
+    "device_type": "mobile",
+    "price": 1362.08
+  },
+  {
+    "user_id": "user_000721",
+    "product_id": "prod_004300",
+    "interaction_type": "view",
+    "rating": null,
+    "timestamp": "2026-03-31T14:12:10.906441",
+    "session_id": "session_001230",
+    "device_type": "tablet",
+    "price": 420.51
+  },
+  {
+    "user_id": "user_000209",
+    "product_id": "prod_004707",
+    "interaction_type": "cart",
+    "rating": null,
+    "timestamp": "2026-02-25T14:12:11.014160",
+    "session_id": "session_006972",
+    "device_type": "mobile",
+    "price": 174.93
+  },
+  {
+    "user_id": "user_000507",
+    "product_id": "prod_000888",
+    "interaction_type": "click",
+    "rating": null,
+    "timestamp": "2026-04-27T14:12:10.887202",
+    "session_id": "session_006232",
+    "device_type": "mobile",
+    "price": 266.57
+  },
+  {
+    "user_id": "user_000836",
+    "product_id": "prod_003218",
+    "interaction_type": "view",
+    "rating": null,
+    "timestamp": "2026-03-18T14:12:11.186385",
+    "session_id": "session_000737",
+    "device_type": "desktop",
+    "price": 32.12
+  },
+  {
+    "user_id": "user_000362",
+    "product_id": "prod_001576",
+    "interaction_type": "click",
+    "rating": null,
+    "timestamp": "2026-02-16T14:12:10.843983",
+    "session_id": "session_001138",
+    "device_type": "mobile",
+    "price": 87.47
+  },
+  {
+    "user_id": "user_000735",
+    "product_id": "prod_004112",
+    "interaction_type": "view",
+    "rating": null,
+    "timestamp": "2026-04-21T14:12:10.929054",
+    "session_id": "session_005609",
+    "device_type": "tablet",
+    "price": 54.69
+  },
+  {
+    "user_id": "user_000161",
+    "product_id": "prod_000149",
+    "interaction_type": "click",
+    "rating": null,
+    "timestamp": "2026-03-04T14:12:11.215796",
+    "session_id": "session_000793",
+    "device_type": "desktop",
+    "price": 1143.46
+  },
+  {
+    "user_id": "user_000075",
+    "product_id": "prod_003629",
+    "interaction_type": "click",
+    "rating": null,
+    "timestamp": "2025-12-07T14:12:11.243916",
+    "session_id": "session_005824",
+    "device_type": "desktop",
+    "price": 287.13
+  },
+  {
+    "user_id": "user_000582",
+    "product_id": "prod_003282",
+    "interaction_type": "view",
+    "rating": null,
+    "timestamp": "2026-02-19T14:12:11.098580",
+    "session_id": "session_000660",
+    "device_type": "tablet",
+    "price": 21.81
+  },
+  {
+    "user_id": "user_000661",
+    "product_id": "prod_002585",
+    "interaction_type": "view",
+    "rating": null,
+    "timestamp": "2026-04-09T14:12:10.949353",
+    "session_id": "session_007467",
+    "device_type": "tablet",
+    "price": 44.91
+  },
+  {
+    "user_id": "user_000297",
+    "product_id": "prod_002755",
+    "interaction_type": "view",
+    "rating": null,
+    "timestamp": "2026-01-29T14:12:11.262406",
+    "session_id": "session_007805",
+    "device_type": "desktop",
+    "price": 368.15
+  },
+  {
+    "user_id": "user_000962",
+    "product_id": "prod_004670",
+    "interaction_type": "view",
+    "rating": null,
+    "timestamp": "2026-04-25T14:12:10.944165",
+    "session_id": "session_000547",
+    "device_type": "tablet",
+    "price": 226.82
+  },
+  {
+    "user_id": "user_000999",
+    "product_id": "prod_001231",
+    "interaction_type": "view",
+    "rating": null,
+    "timestamp": "2026-04-08T14:12:11.205670",
+    "session_id": "session_004263",
+    "device_type": "desktop",
+    "price": 67.13
+  },
+  {
+    "user_id": "user_000275",
+    "product_id": "prod_000354",
+    "interaction_type": "view",
+    "rating": null,
+    "timestamp": "2026-04-19T14:12:10.854399",
+    "session_id": "session_006201",
+    "device_type": "tablet",
+    "price": 1594.18
+  },
+  {
+    "user_id": "user_000383",
+    "product_id": "prod_000009",
+    "interaction_type": "cart",
+    "rating": null,
+    "timestamp": "2026-04-23T14:12:11.246634",
+    "session_id": "session_006095",
+    "device_type": "mobile",
+    "price": 44.79
+  },
+  {
+    "user_id": "user_000138",
+    "product_id": "prod_001669",
+    "interaction_type": "cart",
+    "rating": null,
+    "timestamp": "2026-03-05T14:12:10.927425",
+    "session_id": "session_004516",
+    "device_type": "mobile",
+    "price": 28.71
+  },
+  {
+    "user_id": "user_000566",
+    "product_id": "prod_002347",
+    "interaction_type": "wishlist",
+    "rating": null,
+    "timestamp": "2026-04-26T14:12:10.936758",
+    "session_id": "session_001253",
+    "device_type": "desktop",
+    "price": 620.48
+  },
+  {
+    "user_id": "user_000744",
+    "product_id": "prod_001779",
+    "interaction_type": "click",
+    "rating": null,
+    "timestamp": "2026-03-27T14:12:11.091976",
+    "session_id": "session_004416",
+    "device_type": "desktop",
+    "price": 324.43
+  },
+  {
+    "user_id": "user_000282",
+    "product_id": "prod_001604",
+    "interaction_type": "cart",
+    "rating": null,
+    "timestamp": "2026-02-07T14:12:11.060277",
+    "session_id": "session_007262",
+    "device_type": "desktop",
+    "price": 106.0
+  },
+  {
+    "user_id": "user_000543",
+    "product_id": "prod_000117",
+    "interaction_type": "view",
+    "rating": null,
+    "timestamp": "2026-04-18T14:12:10.870520",
+    "session_id": "session_009432",
+    "device_type": "mobile",
+    "price": 37.23
+  },
+  {
+    "user_id": "user_000475",
+    "product_id": "prod_002012",
+    "interaction_type": "click",
+    "rating": null,
+    "timestamp": "2026-03-17T14:12:10.948614",
+    "session_id": "session_006707",
+    "device_type": "mobile",
+    "price": 791.29
+  },
+  {
+    "user_id": "user_000643",
+    "product_id": "prod_004490",
+    "interaction_type": "view",
+    "rating": null,
+    "timestamp": "2026-03-19T14:12:10.950637",
+    "session_id": "session_007022",
+    "device_type": "tablet",
+    "price": 700.57
+  },
+  {
+    "user_id": "user_000909",
+    "product_id": "prod_000748",
+    "interaction_type": "cart",
+    "rating": null,
+    "timestamp": "2026-01-04T14:12:10.867334",
+    "session_id": "session_004531",
+    "device_type": "mobile",
+    "price": 1111.45
+  },
+  {
+    "user_id": "user_000586",
+    "product_id": "prod_004411",
+    "interaction_type": "wishlist",
+    "rating": null,
+    "timestamp": "2026-03-18T14:12:11.192729",
+    "session_id": "session_006773",
+    "device_type": "desktop",
+    "price": 23.34
+  },
+  {
+    "user_id": "user_000208",
+    "product_id": "prod_000640",
+    "interaction_type": "view",
+    "rating": null,
+    "timestamp": "2026-04-07T14:12:11.190710",
+    "session_id": "session_000557",
+    "device_type": "desktop",
+    "price": 29.87
+  },
+  {
+    "user_id": "user_000176",
+    "product_id": "prod_000454",
+    "interaction_type": "view",
+    "rating": null,
+    "timestamp": "2026-03-19T14:12:11.264537",
+    "session_id": "session_004409",
+    "device_type": "tablet",
+    "price": 60.04
+  },
+  {
+    "user_id": "user_000807",
+    "product_id": "prod_002216",
+    "interaction_type": "click",
+    "rating": null,
+    "timestamp": "2026-02-27T14:12:11.125248",
+    "session_id": "session_006386",
+    "device_type": "mobile",
+    "price": 37.98
+  },
+  {
+    "user_id": "user_000959",
+    "product_id": "prod_003883",
+    "interaction_type": "view",
+    "rating": null,
+    "timestamp": "2026-04-21T14:12:11.120736",
+    "session_id": "session_009391",
+    "device_type": "mobile",
+    "price": 1230.52
+  },
+  {
+    "user_id": "user_000464",
+    "product_id": "prod_000154",
+    "interaction_type": "view",
+    "rating": null,
+    "timestamp": "2026-04-21T14:12:11.248724",
+    "session_id": "session_005830",
+    "device_type": "desktop",
+    "price": 1983.34
+  },
+  {
+    "user_id": "user_000821",
+    "product_id": "prod_003499",
+    "interaction_type": "view",
+    "rating": null,
+    "timestamp": "2026-02-02T14:12:11.103971",
+    "session_id": "session_005250",
+    "device_type": "tablet",
+    "price": 265.13
+  },
+  {
+    "user_id": "user_000208",
+    "product_id": "prod_001315",
+    "interaction_type": "wishlist",
+    "rating": null,
+    "timestamp": "2026-04-18T14:12:11.008960",
+    "session_id": "session_009753",
+    "device_type": "tablet",
+    "price": 452.68
+  },
+  {
+    "user_id": "user_000177",
+    "product_id": "prod_000807",
+    "interaction_type": "view",
+    "rating": null,
+    "timestamp": "2026-04-23T14:12:11.264722",
+    "session_id": "session_008118",
+    "device_type": "desktop",
+    "price": 339.56
+  },
+  {
+    "user_id": "user_000151",
+    "product_id": "prod_003708",
+    "interaction_type": "view",
+    "rating": null,
+    "timestamp": "2026-03-18T14:12:11.261758",
+    "session_id": "session_006732",
+    "device_type": "tablet",
+    "price": 479.01
+  },
+  {
+    "user_id": "user_000501",
+    "product_id": "prod_004064",
+    "interaction_type": "view",
+    "rating": null,
+    "timestamp": "2026-03-27T14:12:11.004029",
+    "session_id": "session_009876",
+    "device_type": "desktop",
+    "price": 44.9
+  },
+  {
+    "user_id": "user_000474",
+    "product_id": "prod_003842",
+    "interaction_type": "cart",
+    "rating": null,
+    "timestamp": "2026-03-19T14:12:11.088669",
+    "session_id": "session_006619",
+    "device_type": "desktop",
+    "price": 375.64
+  },
+  {
+    "user_id": "user_000743",
+    "product_id": "prod_003931",
+    "interaction_type": "cart",
+    "rating": null,
+    "timestamp": "2026-04-14T14:12:11.106125",
+    "session_id": "session_004788",
+    "device_type": "mobile",
+    "price": 257.41
+  },
+  {
+    "user_id": "user_000172",
+    "product_id": "prod_001567",
+    "interaction_type": "click",
+    "rating": null,
+    "timestamp": "2026-04-02T14:12:10.876895",
+    "session_id": "session_003933",
+    "device_type": "tablet",
+    "price": 302.35
+  },
+  {
+    "user_id": "user_000585",
+    "product_id": "prod_002346",
+    "interaction_type": "view",
+    "rating": null,
+    "timestamp": "2026-02-25T14:12:11.044988",
+    "session_id": "session_003751",
+    "device_type": "desktop",
+    "price": 358.62
+  },
+  {
+    "user_id": "user_000035",
+    "product_id": "prod_001938",
+    "interaction_type": "view",
+    "rating": null,
+    "timestamp": "2026-04-02T14:12:11.211114",
+    "session_id": "session_005766",
+    "device_type": "desktop",
+    "price": 46.85
+  },
+  {
+    "user_id": "user_000225",
+    "product_id": "prod_001045",
+    "interaction_type": "view",
+    "rating": null,
+    "timestamp": "2026-02-25T14:12:10.867528",
+    "session_id": "session_004117",
+    "device_type": "desktop",
+    "price": 125.62
+  },
+  {
+    "user_id": "user_000025",
+    "product_id": "prod_003400",
+    "interaction_type": "view",
+    "rating": null,
+    "timestamp": "2026-04-07T14:12:11.221126",
+    "session_id": "session_008734",
+    "device_type": "desktop",
+    "price": 130.23
+  },
+  {
+    "user_id": "user_000759",
+    "product_id": "prod_003093",
+    "interaction_type": "cart",
+    "rating": null,
+    "timestamp": "2026-04-08T14:12:11.146169",
+    "session_id": "session_000735",
+    "device_type": "mobile",
+    "price": 19.9
+  },
+  {
+    "user_id": "user_000780",
+    "product_id": "prod_000351",
+    "interaction_type": "view",
+    "rating": null,
+    "timestamp": "2026-02-28T14:12:11.153764",
+    "session_id": "session_004338",
+    "device_type": "mobile",
+    "price": 107.51
+  },
+  {
+    "user_id": "user_000910",
+    "product_id": "prod_000378",
+    "interaction_type": "view",
+    "rating": null,
+    "timestamp": "2026-02-21T14:12:10.966827",
+    "session_id": "session_002384",
+    "device_type": "desktop",
+    "price": 52.28
+  },
+  {
+    "user_id": "user_000729",
+    "product_id": "prod_001010",
+    "interaction_type": "cart",
+    "rating": null,
+    "timestamp": "2026-03-23T14:12:11.132423",
+    "session_id": "session_004451",
+    "device_type": "desktop",
+    "price": 200.55
+  },
+  {
+    "user_id": "user_000068",
+    "product_id": "prod_002179",
+    "interaction_type": "view",
+    "rating": null,
+    "timestamp": "2026-04-21T14:12:10.986727",
+    "session_id": "session_006729",
+    "device_type": "tablet",
+    "price": 583.31
+  },
+  {
+    "user_id": "user_000730",
+    "product_id": "prod_002752",
+    "interaction_type": "cart",
+    "rating": null,
+    "timestamp": "2026-04-05T14:12:11.016791",
+    "session_id": "session_001263",
+    "device_type": "mobile",
+    "price": 254.86
+  },
+  {
+    "user_id": "user_000902",
+    "product_id": "prod_004461",
+    "interaction_type": "view",
+    "rating": null,
+    "timestamp": "2025-12-28T14:12:11.017754",
+    "session_id": "session_001452",
+    "device_type": "mobile",
+    "price": 1788.14
+  },
+  {
+    "user_id": "user_000970",
+    "product_id": "prod_002940",
+    "interaction_type": "wishlist",
+    "rating": null,
+    "timestamp": "2026-03-16T14:12:10.827440",
+    "session_id": "session_002123",
+    "device_type": "tablet",
+    "price": 1411.13
+  },
+  {
+    "user_id": "user_000596",
+    "product_id": "prod_000077",
+    "interaction_type": "cart",
+    "rating": null,
+    "timestamp": "2026-03-07T14:12:10.903184",
+    "session_id": "session_006802",
+    "device_type": "mobile",
+    "price": 178.76
+  },
+  {
+    "user_id": "user_000593",
+    "product_id": "prod_001387",
+    "interaction_type": "view",
+    "rating": null,
+    "timestamp": "2026-04-09T14:12:11.006306",
+    "session_id": "session_006317",
+    "device_type": "desktop",
+    "price": 450.41
+  },
+  {
+    "user_id": "user_000593",
+    "product_id": "prod_004241",
+    "interaction_type": "view",
+    "rating": null,
+    "timestamp": "2026-04-17T14:12:10.948330",
+    "session_id": "session_009856",
+    "device_type": "desktop",
+    "price": 161.64
+  },
+  {
+    "user_id": "user_000712",
+    "product_id": "prod_004108",
+    "interaction_type": "click",
+    "rating": null,
+    "timestamp": "2026-04-16T14:12:11.143280",
+    "session_id": "session_004917",
+    "device_type": "mobile",
+    "price": 37.53
+  },
+  {
+    "user_id": "user_000174",
+    "product_id": "prod_000198",
+    "interaction_type": "view",
+    "rating": null,
+    "timestamp": "2026-03-10T14:12:10.895946",
+    "session_id": "session_000803",
+    "device_type": "mobile",
+    "price": 123.03
+  },
+  {
+    "user_id": "user_000365",
+    "product_id": "prod_000695",
+    "interaction_type": "view",
+    "rating": null,
+    "timestamp": "2025-12-25T14:12:11.226992",
+    "session_id": "session_008549",
+    "device_type": "mobile",
+    "price": 61.67
+  },
+  {
+    "user_id": "user_000983",
+    "product_id": "prod_003134",
+    "interaction_type": "click",
+    "rating": null,
+    "timestamp": "2026-04-19T14:12:11.119661",
+    "session_id": "session_007914",
+    "device_type": "desktop",
+    "price": 744.48
+  },
+  {
+    "user_id": "user_000100",
+    "product_id": "prod_002673",
+    "interaction_type": "view",
+    "rating": null,
+    "timestamp": "2026-04-09T14:12:11.268684",
+    "session_id": "session_002086",
+    "device_type": "mobile",
+    "price": 16.69
+  },
+  {
+    "user_id": "user_000832",
+    "product_id": "prod_004658",
+    "interaction_type": "purchase",
+    "rating": 3.6,
+    "timestamp": "2026-04-16T14:12:11.126891",
+    "session_id": "session_003664",
+    "device_type": "tablet",
+    "price": 296.86
+  },
+  {
+    "user_id": "user_000300",
+    "product_id": "prod_004154",
+    "interaction_type": "view",
+    "rating": null,
+    "timestamp": "2026-04-06T14:12:11.115281",
+    "session_id": "session_002860",
+    "device_type": "mobile",
+    "price": 263.02
+  },
+  {
+    "user_id": "user_000488",
+    "product_id": "prod_002512",
+    "interaction_type": "purchase",
+    "rating": 3.0,
+    "timestamp": "2026-03-15T14:12:10.925560",
+    "session_id": "session_002737",
+    "device_type": "mobile",
+    "price": 331.46
+  },
+  {
+    "user_id": "user_000736",
+    "product_id": "prod_004676",
+    "interaction_type": "view",
+    "rating": null,
+    "timestamp": "2026-04-26T14:12:11.029997",
+    "session_id": "session_007108",
+    "device_type": "desktop",
+    "price": 134.23
+  },
+  {
+    "user_id": "user_000840",
+    "product_id": "prod_001709",
+    "interaction_type": "wishlist",
+    "rating": null,
+    "timestamp": "2026-04-17T14:12:11.080849",
+    "session_id": "session_000379",
+    "device_type": "desktop",
+    "price": 384.06
+  },
+  {
+    "user_id": "user_000437",
+    "product_id": "prod_000852",
+    "interaction_type": "view",
+    "rating": null,
+    "timestamp": "2026-04-19T14:12:11.133265",
+    "session_id": "session_007148",
+    "device_type": "desktop",
+    "price": 11.85
+  },
+  {
+    "user_id": "user_000942",
+    "product_id": "prod_003149",
+    "interaction_type": "view",
+    "rating": null,
+    "timestamp": "2026-04-18T14:12:11.203212",
+    "session_id": "session_000994",
+    "device_type": "desktop",
+    "price": 252.24
+  },
+  {
+    "user_id": "user_000183",
+    "product_id": "prod_001889",
+    "interaction_type": "view",
+    "rating": null,
+    "timestamp": "2025-12-01T14:12:11.035574",
+    "session_id": "session_003892",
+    "device_type": "mobile",
+    "price": 326.86
+  },
+  {
+    "user_id": "user_000515",
+    "product_id": "prod_001919",
+    "interaction_type": "click",
+    "rating": null,
+    "timestamp": "2026-04-12T14:12:10.843902",
+    "session_id": "session_006562",
+    "device_type": "desktop",
+    "price": 49.38
+  },
+  {
+    "user_id": "user_000334",
+    "product_id": "prod_002073",
+    "interaction_type": "view",
+    "rating": null,
+    "timestamp": "2026-04-24T14:12:11.229059",
+    "session_id": "session_005724",
+    "device_type": "mobile",
+    "price": 327.68
+  },
+  {
+    "user_id": "user_000130",
+    "product_id": "prod_004822",
+    "interaction_type": "view",
+    "rating": null,
+    "timestamp": "2026-04-12T14:12:11.129200",
+    "session_id": "session_007706",
+    "device_type": "tablet",
+    "price": 230.87
+  },
+  {
+    "user_id": "user_000062",
+    "product_id": "prod_002703",
+    "interaction_type": "click",
+    "rating": null,
+    "timestamp": "2026-04-07T14:12:11.022865",
+    "session_id": "session_003271",
+    "device_type": "desktop",
+    "price": 51.56
+  },
+  {
+    "user_id": "user_000619",
+    "product_id": "prod_001904",
+    "interaction_type": "click",
+    "rating": null,
+    "timestamp": "2026-03-20T14:12:10.922034",
+    "session_id": "session_004473",
+    "device_type": "desktop",
+    "price": 84.18
+  },
+  {
+    "user_id": "user_000302",
+    "product_id": "prod_004320",
+    "interaction_type": "cart",
+    "rating": null,
+    "timestamp": "2026-03-30T14:12:11.218266",
+    "session_id": "session_009891",
+    "device_type": "tablet",
+    "price": 6.26
+  },
+  {
+    "user_id": "user_000931",
+    "product_id": "prod_003856",
+    "interaction_type": "view",
+    "rating": null,
+    "timestamp": "2026-04-18T14:12:10.935574",
+    "session_id": "session_003933",
+    "device_type": "mobile",
+    "price": 242.7
+  },
+  {
+    "user_id": "user_000364",
+    "product_id": "prod_001705",
+    "interaction_type": "view",
+    "rating": null,
+    "timestamp": "2026-04-09T14:12:11.105689",
+    "session_id": "session_009333",
+    "device_type": "mobile",
+    "price": 29.49
+  },
+  {
+    "user_id": "user_000252",
+    "product_id": "prod_000635",
+    "interaction_type": "view",
+    "rating": null,
+    "timestamp": "2026-03-27T14:12:11.180333",
+    "session_id": "session_004721",
+    "device_type": "desktop",
+    "price": 1300.76
+  },
+  {
+    "user_id": "user_000618",
+    "product_id": "prod_003438",
+    "interaction_type": "cart",
+    "rating": null,
+    "timestamp": "2026-03-14T14:12:10.910489",
+    "session_id": "session_005798",
+    "device_type": "mobile",
+    "price": 30.58
+  },
+  {
+    "user_id": "user_000456",
+    "product_id": "prod_003971",
+    "interaction_type": "view",
+    "rating": null,
+    "timestamp": "2026-04-17T14:12:11.091487",
+    "session_id": "session_001281",
+    "device_type": "mobile",
+    "price": 278.54
+  },
+  {
+    "user_id": "user_000212",
+    "product_id": "prod_001454",
+    "interaction_type": "click",
+    "rating": null,
+    "timestamp": "2026-03-15T14:12:11.192117",
+    "session_id": "session_004981",
+    "device_type": "tablet",
+    "price": 1521.93
+  },
+  {
+    "user_id": "user_000650",
+    "product_id": "prod_003052",
+    "interaction_type": "view",
+    "rating": null,
+    "timestamp": "2026-04-17T14:12:10.937973",
+    "session_id": "session_006102",
+    "device_type": "tablet",
+    "price": 56.29
+  },
+  {
+    "user_id": "user_000064",
+    "product_id": "prod_002127",
+    "interaction_type": "view",
+    "rating": null,
+    "timestamp": "2026-04-05T14:12:10.939570",
+    "session_id": "session_005300",
+    "device_type": "tablet",
+    "price": 255.75
+  },
+  {
+    "user_id": "user_000747",
+    "product_id": "prod_001263",
+    "interaction_type": "click",
+    "rating": null,
+    "timestamp": "2026-04-25T14:12:11.174599",
+    "session_id": "session_003166",
+    "device_type": "desktop",
+    "price": 281.83
+  },
+  {
+    "user_id": "user_000543",
+    "product_id": "prod_001133",
+    "interaction_type": "view",
+    "rating": null,
+    "timestamp": "2026-03-20T14:12:10.881639",
+    "session_id": "session_001580",
+    "device_type": "desktop",
+    "price": 285.35
+  }
+]

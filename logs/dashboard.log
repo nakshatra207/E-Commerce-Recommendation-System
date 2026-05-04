@@ -1,0 +1,19 @@
+INFO:__main__:Starting Recommendation System Dashboard
+INFO:__main__:Dashboard available at: http://localhost:8080
+INFO:     Started server process [10459]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8080 (Press CTRL+C to quit)
+INFO:     127.0.0.1:53222 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53222 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53230 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38768 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38770 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51292 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59636 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59922 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55114 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42506 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56662 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49190 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58468 - "GET / HTTP/1.1" 200 OK

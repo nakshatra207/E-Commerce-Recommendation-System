@@ -1,0 +1,47 @@
+# Big Data and ML Libraries
+pyspark==3.4.1
+# pyarrow==12.0.1  # Commented out due to potential installation issues
+pyarrow>=10.0.0
+numpy==1.24.3
+pandas==2.0.3
+scikit-learn==1.3.0
+tensorflow==2.16.1
+pandas==2.0.3
+scikit-learn==1.3.0
+tensorflow==2.16.1
+
+# Web Framework
+fastapi==0.101.0
+uvicorn==0.23.2
+pydantic==2.1.1
+
+# Kafka
+kafka-python==2.0.2
+confluent-kafka==2.2.0
+
+# Database and Storage
+redis==4.6.0
+pymongo==4.4.1
+sqlalchemy==2.0.19
+snowflake-connector-python==3.12.2
+
+# Monitoring and Logging
+prometheus-client==0.17.1
+structlog==23.1.0
+psutil==5.9.5
+
+# Utilities
+python-dotenv==1.0.0
+click==8.1.6
+tqdm==4.65.0
+joblib==1.3.2
+
+# Testing
+pytest==7.4.0
+pytest-asyncio==0.21.1
+pytest-cov==4.1.0
+
+# Development
+black==23.7.0
+flake8==6.0.0
+mypy==1.5.1
