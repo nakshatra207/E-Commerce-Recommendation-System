@@ -52,8 +52,6 @@ sleep 3
 
 # 7️⃣ Open all dashboards
 echo "🌐 Opening all dashboards..."
-xdg-open http://localhost:9870 2>/dev/null &
-sleep 1
 xdg-open http://localhost:8080 2>/dev/null &
 sleep 1
 xdg-open http://localhost:8000/docs 2>/dev/null &
@@ -71,8 +69,7 @@ echo -n "Dash:   " && curl -s http://localhost:8080/ 2>/dev/null | grep -q Dashb
 echo ""
 echo "🎉 SYSTEM READY!"
 echo "================"
-echo "📁 HDFS Dashboard:    http://localhost:9870"
-echo "📊 Recommendation UI:  http://localhost:8080"
+echo " Recommendation UI:  http://localhost:8080"
 echo "📚 API Documentation:   http://localhost:8000/docs"
 echo "🔌 API Endpoint:       http://localhost:8000"
 echo ""

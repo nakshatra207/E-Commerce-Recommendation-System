@@ -1,2 +1,39 @@
-./run_project.sh
+cd /home/nakshatra/bigdata/ecommerce-recommendation-system && source recsys-env/bin/activate && bash run_project.sh
+
+
+
+This command will:
+
+✅ Start Redis (caching)
+✅ Prepare data (raw & processed)
+✅ Start API Server (port 8000)
+✅ Start Dashboard (port 8080)
+✅ Auto-open all dashboards in browser
+
+Access your system at:
+
+🏠 Dashboard: http://localhost:8080
+ API: http://localhost:8000
+Run this single command and your entire e-commerce recommendation system will be up and running! 
+
+
+
+hdfs dashboard
+cd /home/nakshatra/bigdata/ecommerce-recommendation-system && source recsys-env/bin/activate && python -c "
+from monitoring.hdfs_dashboard import hdfs_app
+from fastapi.testclient import TestClient
+client = TestClient(hdfs_app)
+r = client.get('/')
+print(f'Status: {r.status_code}, Size: {len(r.text)} bytes')
+if 'HDFS Dashboard Error' in r.text:
+    print('ERROR:', r.text)
+else:
+    print('SUCCESS!')
+    import re
+    clean = re.sub('<[^>]+>', '', r.text)
+    for line in clean.splitlines()[:35]:
+        print(line)
+" 2>&1
+
+
 
